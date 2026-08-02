@@ -1,4 +1,4 @@
-# Fix North Georgia Climate in SimHeaven
+# Fix Southeastern US Climate in SimHeaven
 
 This project contains a small script that tweaks the SimHeaven climate ranges
 for the southeastern United States. It changes the climate maps north of
